@@ -8,6 +8,8 @@
 
 Unified usage statistics for AI coding agents. Tracks token consumption, conversation sessions, tool usage, and cost across multiple products — presented via CLI reports and a local Web Dashboard with calendar heatmap visualization.
 
+<img width="2196" height="1394" alt="image" src="https://github.com/user-attachments/assets/2b3f9d52-b1d5-4efe-9214-eae74f34d867" />
+
 ## Supported Agents
 
 | Agent | Data Source | Token Tracking |
